@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 10px;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+}
+h1{
+    text-align: center;
+    background: linear-gradient(135deg, #ffffff, #a7c5ff, #7ad7ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: 0.5px;
+    text-shadow: 0 2px 12px rgba(122, 215, 255, 0.25);
+    margin-bottom: 18px;
+
+}
+
+.calculator {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 20px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+form .display {
+  display: flex;
+  justify-content: flex-end;
+  margin: 15px 0 25px;
+}
+
+form .display input {
+  flex: 1;
+  font-size: 2.5rem;
+  border: none;
+  outline: none;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: right;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  word-wrap: break-word;
+  overflow-x: auto;
+}
+
+.calculator form div {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* 🎛️ Buttons Style */
+.calculator form input {
+  flex: 1;
+  border: none;
+  outline: none;
+  margin: 6px;
+  font-size: 1.4rem;
+  font-weight: 500;
+  border-radius: 14px;
+  color: #fff;
+  cursor: pointer;
+  padding: 18px 0;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  box-shadow: 4px 4px 8px rgba(0,0,0,0.4),
+              -4px -4px 8px rgba(255,255,255,0.05);
+}
+
+.calculator form input:hover {
+  box-shadow: 6px 6px 12px rgba(0,0,0,0.5),
+              -6px -6px 12px rgba(255,255,255,0.08);
+}
+
+form input.operator {
+  background: linear-gradient(145deg, #f7971e, #ffd200);
+  color: #222;
+  font-weight: 600;
+}
+
+form input.equal {
+  flex: 2;
+  background: linear-gradient(145deg, #00c6ff, #0072ff);
+  color: #fff;
+  font-weight: 600;
+}
+
+form input.clear, form input.delete {
+  background: linear-gradient(145deg, #ff416c, #ff4b2b);
+  color: #fff;
+  font-weight: 600;
+}
+
+@media (max-width: 500px) {
+  .calculator {
+    padding: 15px;
+  }
+  form .display input {
+    font-size: 2rem;
+    padding: 12px;
+  }
+  .calculator form input {
+    font-size: 1.2rem;
+    padding: 14px 0;
+    margin: 5px;
+  }
+}
